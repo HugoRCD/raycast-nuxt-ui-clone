@@ -33,7 +33,7 @@
     "@vueuse/nuxt": "13.9.0",
     "nuxt": "^3.21.11",
     "vue": "latest",
-    "vue-sonner": "^2.0.9"
+    "vue-sonner": "^2.1.0"
   },
   "devDependencies": {
     "@hrcd/eslint-config": "^3.0.3",
